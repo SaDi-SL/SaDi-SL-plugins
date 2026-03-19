@@ -1,0 +1,67 @@
+[
+  {
+    "id": "invoice_detector",
+    "name": "Invoice Detector",
+    "version": "1.0.0",
+    "author": "FilePilot Team",
+    "description": "Automatically detects invoice, bill, and receipt files by filename patterns. Supports PDF, DOCX, and image formats.",
+    "tags": ["finance", "documents", "invoices"],
+    "download_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/invoice_detector/plugin.py",
+    "meta_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/invoice_detector/meta.json",
+    "min_app_version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://github.com/FilePilot-Plugins/plugins/tree/main/invoice_detector"
+  },
+  {
+    "id": "image_sorter",
+    "name": "Image Sorter",
+    "version": "1.1.0",
+    "author": "FilePilot Team",
+    "description": "Sorts images into subfolders by type: photos, screenshots, wallpapers, and icons. Uses EXIF data when available.",
+    "tags": ["images", "media", "photos"],
+    "download_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/image_sorter/plugin.py",
+    "meta_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/image_sorter/meta.json",
+    "min_app_version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://github.com/FilePilot-Plugins/plugins/tree/main/image_sorter"
+  },
+  {
+    "id": "code_classifier",
+    "name": "Code File Classifier",
+    "version": "1.0.0",
+    "author": "FilePilot Community",
+    "description": "Classifies source code files by language: Python, JavaScript, Rust, Go, and more. Groups by project type.",
+    "tags": ["code", "development", "programming"],
+    "download_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/code_classifier/plugin.py",
+    "meta_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/code_classifier/meta.json",
+    "min_app_version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://github.com/FilePilot-Plugins/plugins/tree/main/code_classifier"
+  },
+  {
+    "id": "media_organizer",
+    "name": "Media Organizer",
+    "version": "2.0.0",
+    "author": "FilePilot Community",
+    "description": "Organizes audio, video, and podcast files. Detects music vs lectures vs movies by duration and metadata.",
+    "tags": ["media", "audio", "video", "music"],
+    "download_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/media_organizer/plugin.py",
+    "meta_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/media_organizer/meta.json",
+    "min_app_version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://github.com/FilePilot-Plugins/plugins/tree/main/media_organizer"
+  },
+  {
+    "id": "archive_handler",
+    "name": "Archive Handler",
+    "version": "1.0.0",
+    "author": "FilePilot Team",
+    "description": "Handles ZIP, RAR, 7z, and TAR archives. Can peek inside to classify by content type before moving.",
+    "tags": ["archives", "zip", "compression"],
+    "download_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/archive_handler/plugin.py",
+    "meta_url": "https://raw.githubusercontent.com/FilePilot-Plugins/plugins/main/archive_handler/meta.json",
+    "min_app_version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://github.com/FilePilot-Plugins/plugins/tree/main/archive_handler"
+  }
+]
